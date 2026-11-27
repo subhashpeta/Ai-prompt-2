@@ -1,0 +1,6 @@
+Compare a basic prompt and a detailed prompt.
+Summarize the given article twice:
+1. Using a basic prompt.
+2. Using a detailed prompt.
+Compare both summaries based on length, clarity,
+accuracy and important information.
